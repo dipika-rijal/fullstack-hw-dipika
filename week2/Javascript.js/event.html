@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- event listener -->
+<!-- click → fires when an element is pressed and released.
+mouseover → fires when the cursor enters an element.
+mouseout → fires when the cursor leaves an element.
+input / keydown → input fires when the field value changes; keydown fires when a key is pressed down.
+submit → fires when a form is submitted. -->
+      <button id="btn">click</button>
+      <p id="para"> </p>
+      <h1 id="heading">hover me</h1>
+
+      <input type="text" id = "inputBox" placeholder="Type something here">
+      <p id="display"></p>
+
+      <script>
+
+        const button =  document.getElementById("btn");
+        button.addEventListener ("click",function(){
+
+
+        document.getElementById("para").innerText = " This button was clicked";
+
+
+        const heading = document.getElementById("heading");
+        const input = document.getElementById("")
+
+            heading.addEventListener("mouseover",
+            
+            function(){
+                heading.style.color="green"
+
+            }
+        )
+
+             heading.addEventListener("mouseout",
+             
+             function(){
+                heading.style.color ="black"
+            }
+        );
+
+
+        })
+
+         const input = document.getElementById("name");
+         input.addEventListener("input",function(){
+         document.getElementById("display").innerText = input.value;
+
+         })
+      </script>
+
+</body>
+</html>
